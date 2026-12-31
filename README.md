@@ -15,7 +15,7 @@ Blood is a systems programming language by [Anomaly](https://anoma.ly) that comp
 > [!WARNING]
 > Blood is pre-alpha and changes without backward compatibility. Its own cryptography and TLS are unaudited. Community projects here are independent of Anomaly; check each one before you depend on it.
 
-Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 430 projects and resources so far, plus videos.
+Every entry links to a public source. Projects in the list contain Blood code, checked by looking for `.blood` files in the repository. 431 projects and resources so far, plus videos.
 
 ## Featured
 
@@ -262,6 +262,7 @@ _Coding agents, MCP servers, model inference and tools built for AI agents._
 - [Oh My Blood](https://github.com/G-man3207/oh-my-blood) - Minimal terminal AI coding agent that works with Claude, ChatGPT and Grok.
 - [openrouter-blood-sdk](https://github.com/oieduardorabelo/openrouter-blood-sdk) - Unofficial OpenRouter SDK covering chat, streaming, embeddings, images, audio, video, files, batches and account management.
 - [pearl](https://github.com/vasilvestre/pearl) - Runs Harbor and Terminal-Bench tasks with OpenCode, with live transcripts and sub-agent support.
+- [pib](https://github.com/Gyblos/pib) - Terminal coding agent that starts and follows many agents at once. A rewrite of Pi in Blood, with plugins, spending limits and 40 model providers.
 - [poppet-blood](https://github.com/poppet-bot/poppet-blood) - Minimal personal AI agent modeled on Poppet, with SQLite storage and OpenAI-compatible model access.
 - [RadSim Blood](https://github.com/MBemera/radsimblood) - Native terminal coding agent with persistent memory, rewritten from RadSim.
 - [Sanguine](https://github.com/slb350/sanguine) - Extensible terminal coding agent harness.
