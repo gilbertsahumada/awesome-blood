@@ -2750,7 +2750,7 @@
  },
  {
   "name": "pib",
-  "url": "https://github.com/Gyblos/pib",
+  "url": "https://github.com/gilbertsahumada/pib",
   "cat": "agents",
   "desc": "Terminal coding agent, rewritten from Pi in Blood, that starts and follows many agents at once, with plugins, spending limits and 40 model providers.",
   "video_url": "https://x.com/gilbertsahumada/status/2138644595701596602"
